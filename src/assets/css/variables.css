@@ -1,0 +1,12 @@
+:root {
+    --main-dark: #474747;
+    --main-dark-70: #474747b2;
+    --main-light: #a5a5a5;
+    --main-extra-light: #c3c3c3;
+    --main-extra-light-70: #c3c3c3b2;
+    --primary: #519945;
+    --primary-70: #519945b2;
+    --white: #fff;
+    --text-color: #5f5f5f;
+    --text-input: #353535;
+}
